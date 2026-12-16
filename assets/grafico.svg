@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="300" viewBox="0 0 750 300" font-family="sans-serif">
+<rect width="750" height="300" rx="18" fill="#050807"/>
+<text x="28" y="40" fill="#f7fee7" font-size="20" font-weight="700">Anéis de adesão — Bem-Estar Coletivo</text>
+<text x="28" y="62" fill="#a3b18a" font-size="13">adesão do grupo por desafio · 2026-12-16 · ARA 284</text>
+<circle cx="140" cy="165" r="62" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="16"/>
+<circle cx="140" cy="165" r="62" fill="none" stroke="#a3e635" stroke-width="16" stroke-linecap="round" stroke-dasharray="324.50 389.56" transform="rotate(-90 140 165)"/>
+<text x="140" y="173" text-anchor="middle" fill="#f7fee7" font-size="24" font-weight="700">83%</text>
+<text x="140" y="262" text-anchor="middle" fill="#e7f5d0" font-size="13">Dormir antes das 23h</text>
+<text x="140" y="282" text-anchor="middle" fill="#a3b18a" font-size="12">3 pessoas · meta 14d</text>
+<circle cx="330" cy="165" r="62" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="16"/>
+<circle cx="330" cy="165" r="62" fill="none" stroke="#a3e635" stroke-width="16" stroke-linecap="round" stroke-dasharray="268.79 389.56" transform="rotate(-90 330 165)"/>
+<text x="330" y="173" text-anchor="middle" fill="#f7fee7" font-size="24" font-weight="700">69%</text>
+<text x="330" y="262" text-anchor="middle" fill="#e7f5d0" font-size="13">Caminhada de 20 minutos</text>
+<text x="330" y="282" text-anchor="middle" fill="#a3b18a" font-size="12">4 pessoas · meta 21d</text>
+<circle cx="520" cy="165" r="62" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="16"/>
+<circle cx="520" cy="165" r="62" fill="none" stroke="#a3e635" stroke-width="16" stroke-linecap="round" stroke-dasharray="262.95 389.56" transform="rotate(-90 520 165)"/>
+<text x="520" y="173" text-anchor="middle" fill="#f7fee7" font-size="24" font-weight="700">68%</text>
+<text x="520" y="262" text-anchor="middle" fill="#e7f5d0" font-size="13">Água ao longo do dia</text>
+<text x="520" y="282" text-anchor="middle" fill="#a3b18a" font-size="12">4 pessoas · meta 30d</text>
+</svg>
